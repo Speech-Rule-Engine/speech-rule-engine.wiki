@@ -31,3 +31,25 @@ to
     if java_version <= 1.7:
       args += ['-d32']
 
+## Cleaning up the old closure version
+
+    clean_closure: clean_compiler clean_import_script
+    
+    clean_compiler:
+	@sed -i s/\'-d32\'//g $(CLOSURE_ROOT)/jscompiler.py
+    
+    clean_import_script:
+	@sed -i s/'goog.global.CLOSURE_IMPORT_SCRIPT\;'/'goog.global.CLOSURE_IMPORT_SCRIPT = null\;'/g $(CLOSURE_LIB)/closure/goog/base.js
+
+
+
+## Creating link in the Makefile
+
+    CLOSURE_LIB_LINK = $(SRC_DIR)/$(CLOSURE_LIB_NAME)
+    
+    link: $(CLOSURE_LIB_LINK)
+    
+    $(CLOSURE_LIB_LINK): 
+	@echo "Making link..."
+	@ln -s $(CLOSURE_LIB) $(CLOSURE_LIB_LINK)
+
