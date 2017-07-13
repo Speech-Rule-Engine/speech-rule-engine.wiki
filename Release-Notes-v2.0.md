@@ -14,7 +14,9 @@ __in statu nascendi!__
 
 4. [Emacspeak](http://emacspeak.sourceforge.net/) support. See also the release notes for [Emacspeak v46.0](http://emacspeak.sourceforge.net/releases/release-46.0.html) for details.
 
-4. Improved build system with ``npm install`` using ``closure v20160911.0.0``.
+4. Improved build system with ``npm install`` using latest ``closure`` version (without NTI). 
+
+5. Removes deprecated API functions ``processExpression`` and ``processFile``.
 
 6. Various bug fixes.
 
