@@ -1,4 +1,3 @@
-__in statu nascendi!__
 
 # Changes 
 
