@@ -2,9 +2,6 @@
 
 ## Road Map
 
-* Clearspeak integration
-* Spanish localisation
-* Improved semantic heuristic
 
 ## Manual
 
