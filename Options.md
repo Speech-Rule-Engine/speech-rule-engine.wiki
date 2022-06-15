@@ -37,63 +37,11 @@
 |        |          | mathspeak  | brief, sbrief |
 | ca     | speech   | mathspeak  | brief, default, sbrief |
 |        |          | default    | default, defaultMP, plural |
-|        |          | clearspeak | AbsoluteValue_Auto |
-|        |          |            | Bar_Auto |
-|        |          |            | Caps_Auto |
-|        |          |            | CombinationPermutation_Auto |
-|        |          |            | Currency_Auto |
-|        |          |            | Ellipses_Auto |
-|        |          |            | Enclosed_Auto |
-|        |          |            | Exponent_Auto |
-|        |          |            | Fraction_Auto |
-|        |          |            | Functions_Auto |
-|        |          |            | ImpliedTimes_Auto |
-|        |          |            | Log_Auto |
-|        |          |            | Matrix_Auto |
-|        |          |            | MultiLineLabel_Auto |
-|        |          |            | MultiLineOverview_Auto |
-|        |          |            | MultiLinePausesBetweenColumns_Auto |
-|        |          |            | MultsymbolDot_Auto |
-|        |          |            | MultsymbolX_Auto |
-|        |          |            | Paren_Auto |
-|        |          |            | Prime_Auto |
-|        |          |            | Roots_Auto |
-|        |          |            | SetMemberSymbol_Auto |
-|        |          |            | Sets_Auto |
-|        |          |            | TriangleSymbol_Auto, TriangleSymbol_Delta |
-|        |          |            | Trig_Auto |
-|        |          |            | VerticalLine_Auto |
 |        | prefix   | default    | default |
 |        | summary  | default    | default |
 |        |          | mathspeak  | brief, sbrief |
 | da     | speech   | mathspeak  | brief, default, sbrief |
 |        |          | default    | TriangleSymbol_Delta, default, plural |
-|        |          | clearspeak | AbsoluteValue_Auto |
-|        |          |            | Bar_Auto |
-|        |          |            | Caps_Auto |
-|        |          |            | CombinationPermutation_Auto |
-|        |          |            | Currency_Auto |
-|        |          |            | Ellipses_Auto |
-|        |          |            | Enclosed_Auto |
-|        |          |            | Exponent_Auto |
-|        |          |            | Fraction_Auto |
-|        |          |            | Functions_Auto |
-|        |          |            | ImpliedTimes_Auto |
-|        |          |            | Log_Auto |
-|        |          |            | Matrix_Auto |
-|        |          |            | MultiLineLabel_Auto |
-|        |          |            | MultiLineOverview_Auto |
-|        |          |            | MultiLinePausesBetweenColumns_Auto |
-|        |          |            | MultsymbolDot_Auto |
-|        |          |            | MultsymbolX_Auto |
-|        |          |            | Paren_Auto |
-|        |          |            | Prime_Auto |
-|        |          |            | Roots_Auto |
-|        |          |            | SetMemberSymbol_Auto |
-|        |          |            | Sets_Auto |
-|        |          |            | TriangleSymbol_Auto |
-|        |          |            | Trig_Auto |
-|        |          |            | VerticalLine_Auto |
 |        | prefix   | default    | default |
 |        | summary  | default    | default |
 |        |          | mathspeak  | brief, sbrief |
@@ -130,32 +78,6 @@
 |        |          | mathspeak  | brief, sbrief |
 | es     | speech   | mathspeak  | brief, default, sbrief |
 |        |          | default    | default, defaultMP, plural |
-|        |          | clearspeak | AbsoluteValue_Auto |
-|        |          |            | Bar_Auto |
-|        |          |            | Caps_Auto |
-|        |          |            | CombinationPermutation_Auto |
-|        |          |            | Currency_Auto |
-|        |          |            | Ellipses_Auto |
-|        |          |            | Enclosed_Auto |
-|        |          |            | Exponent_Auto |
-|        |          |            | Fraction_Auto |
-|        |          |            | Functions_Auto |
-|        |          |            | ImpliedTimes_Auto |
-|        |          |            | Log_Auto |
-|        |          |            | Matrix_Auto |
-|        |          |            | MultiLineLabel_Auto |
-|        |          |            | MultiLineOverview_Auto |
-|        |          |            | MultiLinePausesBetweenColumns_Auto |
-|        |          |            | MultsymbolDot_Auto |
-|        |          |            | MultsymbolX_Auto |
-|        |          |            | Paren_Auto |
-|        |          |            | Prime_Auto |
-|        |          |            | Roots_Auto |
-|        |          |            | SetMemberSymbol_Auto |
-|        |          |            | Sets_Auto |
-|        |          |            | TriangleSymbol_Auto, TriangleSymbol_Delta |
-|        |          |            | Trig_Auto |
-|        |          |            | VerticalLine_Auto |
 |        | prefix   | default    | default |
 |        | summary  | default    | default |
 |        |          | mathspeak  | brief, sbrief |
